@@ -34,7 +34,7 @@
   Questions {
     {
       id: 1,
-      userId: "QuestionGuy244",
+      userId: { "QuestionGuy244" },
       content: "This is a question posed",
       score: 17,
       createdAt: some datetime,
@@ -42,7 +42,7 @@
     },
     {
       id: 2,
-      userId: "QuestionGuy244",
+      userId: { "QuestionGuy244" },
       content: "This is second question posed",
       score: 12,
       createdAt: some datetime,
@@ -53,8 +53,8 @@
   Answers {
     {
       id: 1,
-      userId: "AnswerGuy22",
-      questionId: 2,
+      userId: { "AnswerGuy22" },
+      questionId: { 2 },
       content: "This is an answer to question 2",
       score: 3,
       createdAt: some datetime,
@@ -62,8 +62,8 @@
     }
     {
       id: 2,
-      userId: "AnswerGuy22",
-      questionId: 2,
+      userId: { "AnswerGuy22" },
+      questionId: { 2 },
       content: "This is another answer to question 2",
       score: 1,
       createdAt: some datetime,
@@ -71,8 +71,8 @@
     }
     {
       id: 3,
-      userId: "AnswerGuy22",
-      questionId: 1,
+      userId: { "AnswerGuy22" },
+      questionId: { 1 },
       content: "This is an answer to question 1",
       score: 8,
       createdAt: some datetime,
@@ -83,30 +83,30 @@
   Votes {
     {
       id: 1,
-      userId: "QuestionGuy244",
+      userId: { "QuestionGuy244" },
       type: "answerVote",
-      questionId: null,
-      answerId: 1,
+      questionId: { null },
+      answerId: { 1 },
       direction: 1,
       createdAt: some datetime,
       updatedAt: some datetime
     }
     {
       id: 2,
-      userId: "QuestionGuy244",
+      userId: { "QuestionGuy244" },
       type: "answerVote",
-      questionId: null,
-      answerId: 3,
+      questionId: { null },
+      answerId: { 3 },
       direction: -1,
       createdAt: some datetime,
       updatedAt: some datetime
     }
     {
       id: 3,
-      userId: "AnswerGuy22",
+      userId: { "AnswerGuy22" },
       type: "questionVote",
-      questionId: 2,
-      answerId: null,
+      questionId: { 2 },
+      answerId: { null },
       direction: 1,
       createdAt: some datetime,
       updatedAt: some datetime
