@@ -6,7 +6,6 @@
 | email | string | not null, unique |
 | username | string | not null, unique |
 | password | string | not null |
-| token | string | not null, unique, indexed |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
