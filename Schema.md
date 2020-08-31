@@ -39,6 +39,9 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, unique, primary key, indexed |
 | userId | string | not null, unique |
+| type | string | not null |
+| questionId | integer | n/a |
+| answerId | integer | n/a |
 | direction | integer | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null | 
