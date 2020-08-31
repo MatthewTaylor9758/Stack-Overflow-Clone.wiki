@@ -1,5 +1,5 @@
 The react components will have the following structure:
-
+```
 Root
   BrowserRouter
     Provider
@@ -10,7 +10,7 @@ Root
           QuestionAndAnswers
           SideBar
         Footer
-
+```
 The following Routes will be capable of being rendered:
 
 1. '/login'
